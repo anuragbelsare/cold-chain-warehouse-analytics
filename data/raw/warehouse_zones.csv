@@ -1,0 +1,31 @@
+warehouse_code,zone_code,zone_name,capacity_pallets
+WH-MUM-01,FRZ,Frozen (-18 C),2600
+WH-MUM-01,CHL,Chilled (2-8 C),1400
+WH-MUM-01,AMB,Ambient,600
+WH-PUN-01,FRZ,Frozen (-18 C),1500
+WH-PUN-01,CHL,Chilled (2-8 C),900
+WH-PUN-01,AMB,Ambient,400
+WH-AMD-01,FRZ,Frozen (-18 C),1200
+WH-AMD-01,CHL,Chilled (2-8 C),800
+WH-AMD-01,AMB,Ambient,500
+WH-DEL-01,FRZ,Frozen (-18 C),2800
+WH-DEL-01,CHL,Chilled (2-8 C),1600
+WH-DEL-01,AMB,Ambient,700
+WH-LKO-01,FRZ,Frozen (-18 C),900
+WH-LKO-01,CHL,Chilled (2-8 C),600
+WH-LKO-01,AMB,Ambient,300
+WH-BLR-01,FRZ,Frozen (-18 C),2200
+WH-BLR-01,CHL,Chilled (2-8 C),1300
+WH-BLR-01,AMB,Ambient,500
+WH-CHE-01,FRZ,Frozen (-18 C),1800
+WH-CHE-01,CHL,Chilled (2-8 C),1000
+WH-CHE-01,AMB,Ambient,400
+WH-HYD-01,FRZ,Frozen (-18 C),1600
+WH-HYD-01,CHL,Chilled (2-8 C),1000
+WH-HYD-01,AMB,Ambient,400
+WH-KOL-01,FRZ,Frozen (-18 C),1400
+WH-KOL-01,CHL,Chilled (2-8 C),800
+WH-KOL-01,AMB,Ambient,400
+WH-BBI-01,FRZ,Frozen (-18 C),700
+WH-BBI-01,CHL,Chilled (2-8 C),500
+WH-BBI-01,AMB,Ambient,300

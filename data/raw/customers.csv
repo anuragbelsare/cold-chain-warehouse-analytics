@@ -1,0 +1,49 @@
+customer_code,customer_name,segment,credit_days
+C001,Customer 001,Frozen Foods,30
+C002,Customer 002,Dairy,45
+C003,Customer 003,Ice Cream,30
+C004,Customer 004,Pharma,60
+C005,Customer 005,Seafood,45
+C006,Customer 006,QSR,30
+C007,Customer 007,Confectionery,60
+C008,Customer 008,Fresh Produce,60
+C009,Customer 009,Frozen Foods,60
+C010,Customer 010,Dairy,45
+C011,Customer 011,Ice Cream,30
+C012,Customer 012,Pharma,30
+C013,Customer 013,Seafood,45
+C014,Customer 014,QSR,30
+C015,Customer 015,Confectionery,45
+C016,Customer 016,Fresh Produce,45
+C017,Customer 017,Frozen Foods,45
+C018,Customer 018,Dairy,30
+C019,Customer 019,Ice Cream,60
+C020,Customer 020,Pharma,45
+C021,Customer 021,Seafood,45
+C022,Customer 022,QSR,60
+C023,Customer 023,Confectionery,45
+C024,Customer 024,Fresh Produce,30
+C025,Customer 025,Frozen Foods,30
+C026,Customer 026,Dairy,30
+C027,Customer 027,Ice Cream,30
+C028,Customer 028,Pharma,45
+C029,Customer 029,Seafood,45
+C030,Customer 030,QSR,45
+C031,Customer 031,Confectionery,45
+C032,Customer 032,Fresh Produce,30
+C033,Customer 033,Frozen Foods,30
+C034,Customer 034,Dairy,30
+C035,Customer 035,Ice Cream,45
+C036,Customer 036,Pharma,60
+C037,Customer 037,Seafood,45
+C038,Customer 038,QSR,30
+C039,Customer 039,Confectionery,30
+C040,Customer 040,Fresh Produce,45
+C041,Customer 041,Frozen Foods,30
+C042,Customer 042,Dairy,60
+C043,Customer 043,Ice Cream,45
+C044,Customer 044,Pharma,45
+C045,Customer 045,Seafood,45
+C046,Customer 046,QSR,30
+C047,Customer 047,Confectionery,60
+C048,Customer 048,Fresh Produce,60

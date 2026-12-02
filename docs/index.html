@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cold-Chain Warehouse Performance</title>
+<meta name="description" content="Portfolio dashboard on synthetic data: space utilisation, throughput, revenue, receivables ageing and operational control checks for a fictional cold-chain warehousing operator.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="viz-root">
+<header class="top">
+  <div class="title">
+    <h1>Cold-Chain Warehouse Performance</h1>
+    <p class="sub">Fictional operator · 10 warehouses · <span id="asof"></span> · <strong>synthetic data, not real figures</strong></p>
+  </div>
+  <form class="filters" id="filters" aria-label="Filters">
+    <label>Fiscal year<select id="f-fy"></select></label>
+    <label>Region<select id="f-region"></select></label>
+    <label>Warehouse<select id="f-wh"></select></label>
+    <label>Temperature zone<select id="f-zone"></select></label>
+    <button type="button" id="f-reset" class="reset">Reset</button>
+  </form>
+</header>
+
+<main>
+  <section class="kpis" id="kpis" aria-label="Key figures"></section>
+
+  <section class="grid">
+    <article class="card wide">
+      <h2>Space utilisation by month</h2>
+      <p class="note">Average daily occupied pallets ÷ pallet capacity. Dashed line: 85% planning threshold.</p>
+      <div class="chart"><canvas id="c-util-trend" role="img" aria-label="Line chart of monthly space utilisation"></canvas></div>
+      <details><summary>View as table</summary><div class="tbl" id="t-util-trend"></div></details>
+    </article>
+
+    <article class="card">
+      <h2>Utilisation by warehouse</h2>
+      <p class="note">Selected period and zone; ignores the warehouse filter.</p>
+      <div class="chart tall"><canvas id="c-util-wh" role="img" aria-label="Bar chart of utilisation by warehouse"></canvas></div>
+      <details><summary>View as table</summary><div class="tbl" id="t-util-wh"></div></details>
+    </article>
+
+    <article class="card">
+      <h2>Billed revenue by month</h2>
+      <p class="note">₹ lakh, storage and handling.</p>
+      <div class="chart tall"><canvas id="c-rev" role="img" aria-label="Stacked bar chart of revenue by month"></canvas></div>
+      <details><summary>View as table</summary><div class="tbl" id="t-rev"></div></details>
+    </article>
+
+    <article class="card">
+      <h2>Revenue by customer segment</h2>
+      <p class="note">₹ lakh, selected period.</p>
+      <div class="chart tall"><canvas id="c-seg" role="img" aria-label="Bar chart of revenue by customer segment"></canvas></div>
+      <details><summary>View as table</summary><div class="tbl" id="t-seg"></div></details>
+    </article>
+
+    <article class="card">
+      <h2>Receivables ageing</h2>
+      <p class="note">Open invoices at the as-of date, ₹ lakh by days past due. Ignores the fiscal-year filter.</p>
+      <div class="chart"><canvas id="c-ar" role="img" aria-label="Bar chart of receivables by ageing bucket"></canvas></div>
+      <div class="tbl compact" id="t-ar-top"></div>
+      <details><summary>View as table</summary><div class="tbl" id="t-ar"></div></details>
+    </article>
+
+    <article class="card">
+      <h2>Control exceptions by rule</h2>
+      <p class="note">Rules run in SQL on every vehicle movement and payment.</p>
+      <div class="chart tall"><canvas id="c-exc" role="img" aria-label="Bar chart of exceptions by rule"></canvas></div>
+      <details><summary>View as table</summary><div class="tbl" id="t-exc"></div></details>
+    </article>
+
+    <article class="card">
+      <h2>High-severity exceptions per 1,000 movements</h2>
+      <p class="note">Missing dock records, out-of-sequence gate-outs, unposted documents, vehicle overlaps.</p>
+      <div class="chart"><canvas id="c-exc-rate" role="img" aria-label="Line chart of exception rate by month"></canvas></div>
+      <details><summary>View as table</summary><div class="tbl" id="t-exc-rate"></div></details>
+    </article>
+
+    <article class="card wide">
+      <h2>Exception register</h2>
+      <p class="note">Latest high-severity items for the current filters (sample of the most recent 300).</p>
+      <div class="tbl register" id="t-register"></div>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <p>Portfolio project by Anurag Belsare, built with AI-assisted development. Pipeline: Python synthetic data → SQL Server star schema (T-SQL load, KPI views, control checks, row-level security) → JSON export → this page.
+  <a id="repo-link" href="https://github.com/anuragbelsare/cold-chain-warehouse-analytics">Source code and method on GitHub</a>.</p>
+  <p>All names, volumes and amounts are invented. Any resemblance to a real company is coincidental.</p>
+</footer>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

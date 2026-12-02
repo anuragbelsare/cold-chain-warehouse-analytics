@@ -1,0 +1,11 @@
+warehouse_code,warehouse_name,city,region,total_capacity_pallets
+WH-MUM-01,Mumbai Cold Store,Mumbai,West,4600
+WH-PUN-01,Pune Cold Store,Pune,West,2800
+WH-AMD-01,Ahmedabad Cold Store,Ahmedabad,West,2500
+WH-DEL-01,Delhi NCR Cold Store,Delhi NCR,North,5100
+WH-LKO-01,Lucknow Cold Store,Lucknow,North,1800
+WH-BLR-01,Bengaluru Cold Store,Bengaluru,South,4000
+WH-CHE-01,Chennai Cold Store,Chennai,South,3200
+WH-HYD-01,Hyderabad Cold Store,Hyderabad,South,3000
+WH-KOL-01,Kolkata Cold Store,Kolkata,East,2600
+WH-BBI-01,Bhubaneswar Cold Store,Bhubaneswar,East,1500
